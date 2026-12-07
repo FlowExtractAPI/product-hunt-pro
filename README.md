@@ -48,7 +48,15 @@ Running it on Apify gives you **API access**, **scheduling**, **monitoring**, **
 
 ## How much does it cost to scrape Product Hunt?
 
-Runs are billed through your Apify plan. Reviews, comments, makers, hunter, media and email discovery are all included. Start with a small **How many products?** value to see the cost of a run in the Console before scaling up. Any change to the pricing is shown in the Apify Store before you run.
+The Actor uses **pay-per-event** pricing: a small fee when a run starts, a fixed price for every row saved to your dataset, and an add-on for every company email it finds. Your Apify plan sets the price:
+
+| Event | Free plan | Bronze | Silver | Gold and above |
+|---|---|---|---|---|
+| Actor start (once per run) | $0.002 | $0.0015 | $0.001 | $0.001 |
+| Row saved (a product, search result, maker profile or follower) | $0.001 | $0.0008 | $0.0007 | $0.0006 |
+| Company email found | $0.003 | $0.0025 | $0.002 | $0.002 |
+
+That is $1.00 per 1,000 products on the Free plan, $0.80 on Bronze, $0.70 on Silver and $0.60 on Gold. Reviews, comments, makers, hunter and media come with each product at no extra cost. Emails are charged only when **Find company emails** is on and an email is actually found. Set a maximum cost per run and the Actor stops there: only what it charged for is delivered. Start with a small **How many products?** value to see the cost of a run in the Console before scaling up.
 
 ## Input and output examples
 
